@@ -12,7 +12,11 @@ enum StyleArg {
 }
 
 #[derive(Parser, Debug)]
-#[command(name = "cli-comment-remover", version, about = "Strip comments from source code safely")]
+#[command(
+    name = "cli-comment-remover",
+    version,
+    about = "Strip comments from source code safely"
+)]
 struct Cli {
     /// Comment syntax style (auto-detected from file extension if omitted)
     #[arg(short = 's', long = "style", value_enum)]
