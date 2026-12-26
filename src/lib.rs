@@ -1,3 +1,6 @@
+#[cfg(feature = "wasm")]
+pub mod wasm;
+
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum CommentStyle {
     /// C, C++, Rust, Java, Go, JavaScript, TypeScript (`//` and `/* ... */`)
